@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn more about my games and view some of the analytics.">
+  <title>About and Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header id="top">
+    <h1>Game Showcase</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="game1.html">Tile Bomber</a>
+      <a href="game2.html">Pie Pets</a>
+      <a href="game3.html">Majora's Curse</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main id="main" class="info-page">
+    <h2>About My Games</h2>
+    <p>I created these three small games using Unity and published them on itch.io. They were made for game jams, where developers create games around a theme or within a limited time.</p>
+
+    <h3>Games on This Site</h3>
+    <ul>
+      <li><a href="game1.html">Tile Bomber</a> - an action game about launching bombs and dodging enemies.</li>
+      <li><a href="game2.html">Pie Pets</a> - a pie-collecting idle clicker inspired by Cookie Clicker.</li>
+      <li><a href="game3.html">Majora's Curse</a> - a Majora's Mask inspired adventure.</li>
+    </ul>
+    
+<h2>My itch.io Analytics</h2>
+
+<p>
+  Below are the total statistics for my three games
+  published on itch.io. These statistics show how
+  many people have viewed, downloaded, and played
+  each game since they were published.
+</p>
+
+<div class="table-scroll" tabindex="0" role="region"
+     aria-label="game analytics table, scroll horizontally if needed">
+  <table>
+    <caption>itch.io Game Statistics (November 2026)</caption>
+    <thead>
+      <tr>
+        <th scope="col">Game</th>
+        <th scope="col">Views</th>
+        <th scope="col">Downloads</th>
+        <th scope="col">Browser Plays</th>
+        <th scope="col">Ratings</th>
+        <th scope="col">Collections</th>
+        <th scope="col">Comments</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Tile Bomber</th>
+        <td>183</td>
+        <td>7</td>
+        <td>53</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <th scope="row">Pie Pets</th>
+        <td>3,106</td>
+        <td>177</td>
+        <td>1,797</td>
+        <td>8</td>
+        <td>17</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <th scope="row">Majora's Curse</th>
+        <td>359</td>
+        <td>24</td>
+        <td>123</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p>
+  Pie Pets has received the most attention out of
+  my three games, with over 3,000 views and nearly
+  1,800 browser plays! People clearly like idle games.
+</p>
+
+
+    <h2>Game Feedback</h2>
+    <p>Which game would you like to see updated?</p>
+    <form id="feedback-form">
+      <label for="game-choice">Choose a game:</label>
+      <select id="game-choice" name="game" required>
+        <option value="">Select a game</option>
+        <option value="Tile Bomber">Tile Bomber</option>
+        <option value="Pie Pets">Pie Pets</option>
+        <option value="Majora's Curse">Majora's Curse</option>
+      </select>
+
+      <label for="feedback">What would you like to see improved?</label>
+      <textarea id="feedback" name="feedback" rows="4" minlength="3" maxlength="500" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="feedback-result" role="status" aria-live="polite"></p>
+  </main>
+  <footer>
+    <p>Made in 2026 by Eric Plance for SDEV-153</p>
+    <p>Find my games on <a href="https://verkzo.itch.io/">itch.io</a> | <a href="https://itch.io/jams">Game Jams</a> | <a href="https://docs.unity3d.com/">Unity Documentation</a></p>
+  </footer>
+</body>
+</html>

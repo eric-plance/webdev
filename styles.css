@@ -1,67 +1,103 @@
-
-* {
-    box-sizing: border-box;
+* 
+{ 
+    box-sizing: border-box; 
 }
 
-body {
+body 
+{
     margin: 0;
     font-family: Arial, sans-serif;
+    font-size: 18px;
     color: #222;
     background: #fff;
     line-height: 1.5;
 }
 
-header, footer {
+header, footer 
+{
     background: #181818;
+    color: white;
     text-align: center;
     padding: 16px;
 }
 
-header h1 {
-    margin: 0 0 8px;
-    color: white;
+header h1 
+{ 
+    margin: 0 0 8px; 
 }
 
-nav {
+nav 
+{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 8px 20px;
 }
 
-nav a {
-    text-decoration: none;
+nav a 
+{
     color: white;
+    text-decoration: underline;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 8px;
 }
 
-a {
-    color: #064c83;
+a 
+{ 
+    color: #064c83; 
 }
 
-a:focus-visible {
-    outline: 3px solid #124e8c;
+footer a 
+{ 
+    color: #fff; 
+}
+
+a:focus-visible, button:focus-visible, select:focus-visible, textarea:focus-visible 
+{
+    outline: 3px solid #e6a400;
     outline-offset: 3px;
 }
 
-.welcome {
+.skip-link 
+{
+    position: absolute;
+    left: -9999px;
+    top: 4px;
+    padding: 8px;
+    background: white;
+    z-index: 10;
+}
+.skip-link:focus 
+{ 
+    left: 8px; 
+}
+
+.welcome 
+{
     background: #edf5fb;
     text-align: center;
     padding: 24px 16px 32px;
 }
 
-.site-banner {
+.site-banner 
+{
     display: block;
     width: 100%;
     height: 300px;
     object-fit: cover;
 }
 
-#games {
-    padding: 24px 16px;
-    text-align: center;
+#games 
+{ 
+    padding: 24px 16px; 
+    text-align: center; 
 }
 
-.game-grid {
+.game-grid 
+{
     max-width: 1050px;
     margin: 0 auto;
     display: grid;
@@ -69,7 +105,8 @@ a:focus-visible {
     gap: 16px;
 }
 
-.game-card {
+.game-card 
+{
     border: 1px solid #aaa;
     padding: 16px;
     display: flex;
@@ -77,41 +114,62 @@ a:focus-visible {
     align-items: center;
 }
 
-.game-card p {
-    flex: 1;
+.game-card p 
+{ 
+    flex: 1; 
 }
 
-.game-preview {
+.game-preview 
+{
     width: 100%;
     height: 140px;
     object-fit: cover;
     border: 1px solid #aaa;
 }
 
-.play-button {
+.play-button 
+{
     display: inline-block;
-    font: inherit;
-    padding: 8px 16px;
-    border: 1px solid #777;
+    padding: 12px 16px;
+    min-height: 46px;
+    border: 1px solid #555;
     background: #fff;
     color: #222;
-    cursor: pointer;
+    text-decoration: underline;
 }
 
-.play-button:hover {
-    background: #e9e9e9;
+.play-button:hover 
+{ 
+    background: #e9e9e9; 
 }
 
-.game-page {
-    max-width: 980px;
+.game-page, .info-page 
+{
+    max-width: 1320px;
     padding: 20px 16px;
-    margin: auto;
-    text-align: center;
+    margin: 0 auto;
+}
+.game-page 
+{ 
+    text-align: center; 
 }
 
-.game-container {
-    text-align: center;
-    margin: 20px auto;
+.game-page > p 
+{
+    max-width: 850px; 
+    margin: 20px auto; 
+}
+
+.controls-list 
+{
+    max-width: 760px;
+    margin: 0 auto 20px;
+    text-align: left;
+}
+
+.game-container 
+{ 
+    margin: 20px auto; 
 }
 
 .game-container iframe {
@@ -120,20 +178,107 @@ a:focus-visible {
     max-width: 1280px;
     height: 820px;
     margin: 0 auto;
-    border: none;
+    border: 0;
 }
 
-/* Footer */
-footer {
+.game-container iframe[src*="8757511"] 
+{ 
+    max-width: 960px;
+    height: 670px;
+}
+
+.game-container iframe[src*="15887683"] 
+{ 
+    height: 740px; 
+}
+
+.info-page 
+{
+    max-width: 900px; 
+}
+
+.info-page h2 
+{ 
+    margin-top: 24px; 
+}
+
+.table-scroll 
+{ 
+    overflow-x: auto; 
+}
+
+table 
+{ 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+caption 
+{ 
+    text-align: left; 
+    font-weight: bold; 
+    padding: 8px 0; 
+}
+
+th, td 
+{ 
+    border: 1px solid #888; 
+    padding: 8px; 
+    text-align: left; 
+}
+
+th 
+{ 
+    background: #edf5fb; 
+}
+
+form 
+{ 
+    max-width: 650px; 
+}
+
+form label 
+{ 
+    display: block; 
+    margin: 14px 0 5px; 
+    font-weight: bold; 
+}
+
+form select, form textarea 
+{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #555;
+}
+
+form button 
+{
     margin-top: 16px;
+    min-height: 46px;
+    padding: 8px 16px;
+    font: inherit;
+    cursor: pointer;
 }
 
-footer p {
-    color: white;
+#feedback-result 
+{ 
+    overflow-wrap: anywhere; 
 }
 
-@media (max-width: 650px) {
-    .game-grid {
-        grid-template-columns: 1fr;
-    }
+footer 
+{ 
+    margin-top: 16px; 
+}
+
+footer p 
+{ 
+    margin: 8px 0; 
+}
+
+@media (max-width: 700px) 
+{
+    .game-grid { grid-template-columns: 1fr; }
+    .site-banner { height: auto; }
+    .game-container iframe { height: 60vw; min-height: 300px; }
 }
