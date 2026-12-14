@@ -282,3 +282,29 @@ footer p
     .site-banner { height: auto; }
     .game-container iframe { height: 60vw; min-height: 300px; }
 }
+
+.logo-link 
+{
+    display: inline-block;
+}
+
+.site-logo 
+{
+    display: block;
+    width: 65px;
+    height: auto;
+    margin: 0 auto 8px;
+}
+
+.logo-header
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-header .site-logo 
+{
+    margin: 0;
+}

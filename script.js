@@ -12,5 +12,5 @@ feedbackForm.addEventListener("submit", function (event) {
         return;
     }
 
-    result.textContent = "Feedback for " + game + ": " + feedback + "submitted.";
+    result.textContent = "Feedback for " + game + ": " + feedback + " submitted.";
 });
